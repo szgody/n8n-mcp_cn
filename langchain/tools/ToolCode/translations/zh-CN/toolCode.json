@@ -1,0 +1,14 @@
+{
+  "header": { "displayName": "代码工具" },
+  "nodeView": {
+    "displayName": "代码工具",
+    "description": "将自定义代码作为工具运行",
+    "params": {
+      "name": { "displayName": "工具名称" },
+      "description": { "displayName": "工具描述" },
+      "language": { "displayName": "编程语言" },
+      "jsCode": { "displayName": "JavaScript 代码" },
+      "pythonCode": { "displayName": "Python 代码" }
+    }
+  }
+}

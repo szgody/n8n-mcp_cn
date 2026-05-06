@@ -1,0 +1,7 @@
+{
+  "header": { "displayName": "Wikipedia 工具" },
+  "nodeView": {
+    "displayName": "Wikipedia 工具",
+    "description": "允许 AI 智能体搜索 Wikipedia"
+  }
+}

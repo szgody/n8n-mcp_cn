@@ -1,0 +1,10 @@
+{
+  "header": { "displayName": "摘要链" },
+  "nodeView": {
+    "displayName": "摘要链",
+    "description": "使用 LLM 对文档进行摘要",
+    "params": {
+      "options": { "displayName": "选项" }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "header": { "displayName": "窗口缓冲记忆" },
+  "nodeView": {
+    "displayName": "窗口缓冲记忆",
+    "description": "将最后 N 条消息存储在内存中",
+    "params": {
+      "sessionKey": { "displayName": "会话密钥" },
+      "contextWindowLength": { "displayName": "上下文窗口长度" }
+    }
+  }
+}

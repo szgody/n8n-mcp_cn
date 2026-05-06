@@ -1,0 +1,32 @@
+{
+  "header": { "displayName": "Webhook 触发器" },
+  "nodeView": {
+    "displayName": "Webhook 触发器",
+    "description": "当 Webhook 被调用时启动工作流",
+    "params": {
+      "multipleMethods": { "displayName": "允许多种 HTTP 方法" },
+      "httpMethod": { "displayName": "HTTP 方法", "description": "要监听的 HTTP 方法" },
+      "path": { "displayName": "路径", "description": "Webhook 的 URL 路径" },
+      "authentication": {
+        "displayName": "认证",
+        "options": {
+          "none": { "displayName": "无认证" },
+          "basicAuth": { "displayName": "Basic Auth" },
+          "headerAuth": { "displayName": "Header Auth" },
+          "jwtAuth": { "displayName": "JWT Auth" }
+        }
+      },
+      "responseMode": {
+        "displayName": "响应方式",
+        "options": {
+          "onReceived": { "displayName": "收到请求时立即响应" },
+          "lastNode": { "displayName": "使用最后一个节点的数据响应" },
+          "responseNode": { "displayName": "使用响应节点" }
+        }
+      },
+      "responseData": { "displayName": "响应数据" },
+      "responseCode": { "displayName": "响应状态码" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

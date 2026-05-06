@@ -1,0 +1,51 @@
+{
+  "header": { "displayName": "HTTP 请求" },
+  "nodeView": {
+    "displayName": "HTTP 请求",
+    "description": "发起 HTTP 请求并返回响应数据",
+    "params": {
+      "method": {
+        "displayName": "请求方法",
+        "description": "要使用的 HTTP 请求方法",
+        "options": {
+          "DELETE": { "displayName": "DELETE" },
+          "GET": { "displayName": "GET" },
+          "HEAD": { "displayName": "HEAD" },
+          "OPTIONS": { "displayName": "OPTIONS" },
+          "PATCH": { "displayName": "PATCH" },
+          "POST": { "displayName": "POST" },
+          "PUT": { "displayName": "PUT" }
+        }
+      },
+      "url": { "displayName": "URL", "description": "要请求的 URL 地址" },
+      "authentication": {
+        "displayName": "认证",
+        "options": {
+          "none": { "displayName": "无认证" },
+          "genericCredentialType": { "displayName": "通用凭据" },
+          "predefinedCredentialType": { "displayName": "预设凭据" }
+        }
+      },
+      "sendQuery": { "displayName": "发送查询参数", "description": "是否在请求中包含查询参数" },
+      "queryParameters": { "displayName": "查询参数" },
+      "sendHeaders": { "displayName": "发送请求头", "description": "是否在请求中包含自定义请求头" },
+      "headerParameters": { "displayName": "请求头" },
+      "sendBody": { "displayName": "发送请求体", "description": "是否在请求中包含请求体" },
+      "specifyBody": {
+        "displayName": "指定请求体",
+        "options": {
+          "keypair": { "displayName": "键值对" },
+          "json": { "displayName": "JSON" },
+          "multipart-form-data": { "displayName": "multipart/form-data" },
+          "form-urlencoded": { "displayName": "form-urlencoded" },
+          "binaryData": { "displayName": "二进制数据" },
+          "raw": { "displayName": "原始数据" }
+        }
+      },
+      "jsonBody": { "displayName": "JSON 请求体" },
+      "bodyParameters": { "displayName": "请求体参数" },
+      "options": { "displayName": "选项" },
+      "response": { "displayName": "响应" }
+    }
+  }
+}

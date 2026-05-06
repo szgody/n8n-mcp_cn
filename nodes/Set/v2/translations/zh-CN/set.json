@@ -1,0 +1,22 @@
+{
+  "header": { "displayName": "编辑字段" },
+  "nodeView": {
+    "displayName": "编辑字段 (Set)",
+    "description": "修改、添加或删除项目字段",
+    "params": {
+      "mode": {
+        "displayName": "模式",
+        "options": {
+          "manual": { "displayName": "手动映射" },
+          "autoMapInputData": { "displayName": "自动映射" },
+          "raw": { "displayName": "JSON 输入" }
+        }
+      },
+      "duplicateItem": { "displayName": "复制项目", "description": "创建多个项目副本" },
+      "duplicateCount": { "displayName": "复制次数", "description": "要创建的项目副本数量" },
+      "fields": { "displayName": "要设置的字段" },
+      "jsonOutput": { "displayName": "JSON" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

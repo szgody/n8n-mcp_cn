@@ -1,0 +1,12 @@
+{
+  "header": { "displayName": "文本分类" },
+  "nodeView": {
+    "displayName": "文本分类",
+    "description": "将文本分类到预定义的类别中",
+    "params": {
+      "inputText": { "displayName": "输入文本" },
+      "categories": { "displayName": "分类类别" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

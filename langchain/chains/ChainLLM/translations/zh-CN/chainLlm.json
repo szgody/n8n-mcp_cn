@@ -1,0 +1,19 @@
+{
+  "header": { "displayName": "基础 LLM 链" },
+  "nodeView": {
+    "displayName": "基础 LLM 链",
+    "description": "构建一个基础的 LLM 链，并可选择内存功能",
+    "params": {
+      "promptType": {
+        "displayName": "提示词",
+        "options": {
+          "auto": { "displayName": "从前一节点获取" },
+          "define": { "displayName": "手动定义" }
+        }
+      },
+      "text": { "displayName": "文本" },
+      "messages": { "displayName": "消息" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

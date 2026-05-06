@@ -1,0 +1,10 @@
+{
+  "header": { "displayName": "便签" },
+  "nodeView": {
+    "displayName": "便签",
+    "description": "在工作流画布上添加注释",
+    "params": {
+      "content": { "displayName": "内容", "description": "便签中显示的文字内容" }
+    }
+  }
+}

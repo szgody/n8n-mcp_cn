@@ -1,0 +1,33 @@
+{
+  "header": { "displayName": "GitHub" },
+  "nodeView": {
+    "displayName": "GitHub",
+    "description": "与 GitHub API 交互",
+    "params": {
+      "authentication": {
+        "displayName": "认证方式",
+        "options": {
+          "accessToken": { "displayName": "访问令牌" },
+          "oAuth2": { "displayName": "OAuth2" }
+        }
+      },
+      "resource": {
+        "displayName": "资源",
+        "options": {
+          "file": { "displayName": "文件" },
+          "issue": { "displayName": "Issue" },
+          "repository": { "displayName": "仓库" },
+          "release": { "displayName": "发布" },
+          "review": { "displayName": "代码审查" },
+          "pullRequest": { "displayName": "Pull Request" },
+          "user": { "displayName": "用户" },
+          "organization": { "displayName": "组织" }
+        }
+      },
+      "operation": { "displayName": "操作" },
+      "owner": { "displayName": "仓库所有者" },
+      "repository": { "displayName": "仓库名称" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

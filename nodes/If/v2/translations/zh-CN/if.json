@@ -1,0 +1,20 @@
+{
+  "header": { "displayName": "条件判断" },
+  "nodeView": {
+    "displayName": "条件判断 (If)",
+    "description": "将项目路由到不同分支（是/否）",
+    "params": {
+      "conditions": {
+        "displayName": "条件",
+        "description": "用于路由项目的条件"
+      },
+      "looseTypeValidation": {
+        "displayName": "必要时转换类型",
+        "description": "启用后会在比较时尝试转换值类型"
+      },
+      "options": {
+        "displayName": "选项"
+      }
+    }
+  }
+}

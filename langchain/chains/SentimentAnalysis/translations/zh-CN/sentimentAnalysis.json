@@ -1,0 +1,11 @@
+{
+  "header": { "displayName": "情感分析" },
+  "nodeView": {
+    "displayName": "情感分析",
+    "description": "分析文本情感倾向（正面/负面/中性）",
+    "params": {
+      "inputText": { "displayName": "输入文本" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

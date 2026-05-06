@@ -1,0 +1,20 @@
+{
+  "header": { "displayName": "Google 表格" },
+  "nodeView": {
+    "displayName": "Google 表格",
+    "description": "读取、写入和操作 Google Sheets 中的数据",
+    "params": {
+      "resource": {
+        "displayName": "资源",
+        "options": {
+          "spreadsheet": { "displayName": "电子表格" },
+          "sheet": { "displayName": "工作表" }
+        }
+      },
+      "operation": { "displayName": "操作" },
+      "documentId": { "displayName": "文档 ID" },
+      "sheetName": { "displayName": "工作表名称" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

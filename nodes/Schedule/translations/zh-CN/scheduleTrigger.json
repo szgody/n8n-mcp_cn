@@ -1,0 +1,27 @@
+{
+  "header": { "displayName": "定时触发器" },
+  "nodeView": {
+    "displayName": "定时触发器",
+    "description": "按设定的时间表触发工作流",
+    "params": {
+      "rule": {
+        "displayName": "触发规则",
+        "values": {
+          "interval": {
+            "field": {
+              "displayName": "触发间隔",
+              "options": {
+                "minutes": { "displayName": "分钟" },
+                "hours": { "displayName": "小时" },
+                "days": { "displayName": "天" },
+                "weeks": { "displayName": "周" },
+                "months": { "displayName": "月" },
+                "cronExpression": { "displayName": "Cron 表达式" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

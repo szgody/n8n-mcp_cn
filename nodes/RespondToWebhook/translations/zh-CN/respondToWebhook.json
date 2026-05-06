@@ -1,0 +1,24 @@
+{
+  "header": { "displayName": "响应 Webhook" },
+  "nodeView": {
+    "displayName": "响应 Webhook",
+    "description": "向等待中的 Webhook 节点发送响应",
+    "params": {
+      "respondWith": {
+        "displayName": "响应内容",
+        "options": {
+          "allIncomingItems": { "displayName": "所有输入项" },
+          "firstIncomingItem": { "displayName": "第一个输入项" },
+          "json": { "displayName": "JSON" },
+          "text": { "displayName": "纯文本" },
+          "binary": { "displayName": "二进制文件" },
+          "redirect": { "displayName": "重定向 URL" },
+          "noData": { "displayName": "无数据" }
+        }
+      },
+      "responseBody": { "displayName": "响应正文" },
+      "responseCode": { "displayName": "响应状态码" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

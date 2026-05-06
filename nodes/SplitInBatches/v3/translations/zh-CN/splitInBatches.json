@@ -1,0 +1,11 @@
+{
+  "header": { "displayName": "批量拆分" },
+  "nodeView": {
+    "displayName": "批量拆分",
+    "description": "将数据分批循环处理",
+    "params": {
+      "batchSize": { "displayName": "批量大小", "description": "每次循环处理的项目数量" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

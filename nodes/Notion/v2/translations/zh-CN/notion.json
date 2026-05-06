@@ -1,0 +1,20 @@
+{
+  "header": { "displayName": "Notion" },
+  "nodeView": {
+    "displayName": "Notion",
+    "description": "与 Notion API 交互",
+    "params": {
+      "resource": {
+        "displayName": "资源",
+        "options": {
+          "block": { "displayName": "块" },
+          "database": { "displayName": "数据库" },
+          "databasePage": { "displayName": "数据库页面" },
+          "page": { "displayName": "页面" },
+          "user": { "displayName": "用户" }
+        }
+      },
+      "operation": { "displayName": "操作" }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "header": { "displayName": "无操作" },
+  "nodeView": {
+    "displayName": "无操作",
+    "description": "不执行任何操作，直接传递数据"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "header": { "displayName": "OpenAI 聊天模型" },
+  "nodeView": {
+    "displayName": "OpenAI 聊天模型",
+    "description": "使用 OpenAI 的聊天模型生成文本",
+    "params": {
+      "model": { "displayName": "模型" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

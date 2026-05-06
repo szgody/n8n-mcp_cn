@@ -1,0 +1,20 @@
+{
+  "header": { "displayName": "AI 智能体" },
+  "nodeView": {
+    "displayName": "AI 智能体",
+    "description": "灵活地运行 AI 智能体，使用工具回答问题",
+    "params": {
+      "promptType": {
+        "displayName": "提示词",
+        "options": {
+          "auto": { "displayName": "从前一节点获取" },
+          "define": { "displayName": "手动定义" }
+        }
+      },
+      "text": { "displayName": "文本" },
+      "systemMessage": { "displayName": "系统提示词" },
+      "hasOutputParser": { "displayName": "使用输出解析器" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

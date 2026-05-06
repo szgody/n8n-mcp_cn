@@ -1,0 +1,12 @@
+{
+  "header": { "displayName": "过滤器" },
+  "nodeView": {
+    "displayName": "过滤器",
+    "description": "根据条件过滤项目",
+    "params": {
+      "conditions": { "displayName": "条件", "description": "用于过滤项目的条件" },
+      "looseTypeValidation": { "displayName": "必要时转换类型" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

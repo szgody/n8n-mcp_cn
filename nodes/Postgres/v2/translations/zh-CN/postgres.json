@@ -1,0 +1,31 @@
+{
+  "header": { "displayName": "PostgreSQL" },
+  "nodeView": {
+    "displayName": "PostgreSQL",
+    "description": "与 PostgreSQL 数据库交互",
+    "params": {
+      "resource": {
+        "displayName": "资源",
+        "options": {
+          "database": { "displayName": "数据库" }
+        }
+      },
+      "operation": {
+        "displayName": "操作",
+        "options": {
+          "executeQuery": { "displayName": "执行查询" },
+          "insert": { "displayName": "插入数据" },
+          "update": { "displayName": "更新数据" },
+          "upsert": { "displayName": "插入/更新数据" },
+          "deleteTable": { "displayName": "删除数据" },
+          "select": { "displayName": "查询数据" }
+        }
+      },
+      "schema": { "displayName": "Schema" },
+      "table": { "displayName": "表名" },
+      "query": { "displayName": "SQL 查询" },
+      "columns": { "displayName": "字段" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

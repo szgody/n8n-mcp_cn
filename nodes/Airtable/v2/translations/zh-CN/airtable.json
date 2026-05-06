@@ -1,0 +1,20 @@
+{
+  "header": { "displayName": "Airtable" },
+  "nodeView": {
+    "displayName": "Airtable",
+    "description": "与 Airtable 表格交互",
+    "params": {
+      "resource": {
+        "displayName": "资源",
+        "options": {
+          "record": { "displayName": "记录" },
+          "base": { "displayName": "工作区" }
+        }
+      },
+      "operation": { "displayName": "操作" },
+      "base": { "displayName": "Base" },
+      "table": { "displayName": "表格" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

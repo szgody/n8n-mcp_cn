@@ -1,0 +1,31 @@
+{
+  "header": { "displayName": "等待" },
+  "nodeView": {
+    "displayName": "等待",
+    "description": "暂停工作流执行，等待特定事件或时间",
+    "params": {
+      "resume": {
+        "displayName": "恢复方式",
+        "options": {
+          "timeInterval": { "displayName": "经过一段时间后" },
+          "specificTime": { "displayName": "在特定时间" },
+          "webhook": { "displayName": "Webhook 调用后" },
+          "form": { "displayName": "表单提交后" },
+          "approval": { "displayName": "等待审批" }
+        }
+      },
+      "amount": { "displayName": "等待时长" },
+      "unit": {
+        "displayName": "时间单位",
+        "options": {
+          "seconds": { "displayName": "秒" },
+          "minutes": { "displayName": "分钟" },
+          "hours": { "displayName": "小时" },
+          "days": { "displayName": "天" }
+        }
+      },
+      "dateTime": { "displayName": "日期和时间" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

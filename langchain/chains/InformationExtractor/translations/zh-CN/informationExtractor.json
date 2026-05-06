@@ -1,0 +1,12 @@
+{
+  "header": { "displayName": "信息提取" },
+  "nodeView": {
+    "displayName": "信息提取",
+    "description": "从文本中提取结构化信息",
+    "params": {
+      "inputText": { "displayName": "输入文本" },
+      "schema": { "displayName": "输出模式" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

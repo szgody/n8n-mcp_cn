@@ -1,0 +1,14 @@
+{
+  "header": { "displayName": "HTTP 请求工具" },
+  "nodeView": {
+    "displayName": "HTTP 请求工具",
+    "description": "将 HTTP 请求作为工具使用",
+    "params": {
+      "name": { "displayName": "工具名称" },
+      "description": { "displayName": "工具描述" },
+      "method": { "displayName": "请求方法" },
+      "url": { "displayName": "URL" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

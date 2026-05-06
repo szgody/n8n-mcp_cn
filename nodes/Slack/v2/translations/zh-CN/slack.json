@@ -1,0 +1,32 @@
+{
+  "header": { "displayName": "Slack" },
+  "nodeView": {
+    "displayName": "Slack",
+    "description": "调用 Slack API",
+    "params": {
+      "authentication": {
+        "displayName": "认证方式",
+        "options": {
+          "accessToken": { "displayName": "访问令牌" },
+          "oAuth2": { "displayName": "OAuth2" }
+        }
+      },
+      "resource": {
+        "displayName": "资源",
+        "options": {
+          "channel": { "displayName": "频道" },
+          "message": { "displayName": "消息" },
+          "reaction": { "displayName": "表情回应" },
+          "star": { "displayName": "星标" },
+          "file": { "displayName": "文件" },
+          "user": { "displayName": "用户" },
+          "userGroup": { "displayName": "用户组" }
+        }
+      },
+      "operation": { "displayName": "操作" },
+      "channelId": { "displayName": "频道" },
+      "text": { "displayName": "消息内容" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

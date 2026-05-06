@@ -1,0 +1,21 @@
+{
+  "header": { "displayName": "条件分支" },
+  "nodeView": {
+    "displayName": "条件分支 (Switch)",
+    "description": "根据定义的表达式或规则路由项目",
+    "params": {
+      "mode": {
+        "displayName": "模式",
+        "options": {
+          "expression": { "displayName": "表达式" },
+          "rules": { "displayName": "规则" }
+        }
+      },
+      "numberOutputs": { "displayName": "输出数量" },
+      "output": { "displayName": "输出索引" },
+      "rules": { "displayName": "路由规则" },
+      "looseTypeValidation": { "displayName": "必要时转换类型" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

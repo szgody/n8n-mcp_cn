@@ -1,0 +1,24 @@
+{
+  "header": { "displayName": "发送邮件" },
+  "nodeView": {
+    "displayName": "发送邮件",
+    "description": "使用 SMTP 协议发送邮件",
+    "params": {
+      "fromEmail": { "displayName": "发件人邮箱", "description": "发件人的邮箱地址" },
+      "toEmail": { "displayName": "收件人邮箱", "description": "收件人的邮箱地址" },
+      "subject": { "displayName": "邮件主题" },
+      "emailFormat": {
+        "displayName": "邮件格式",
+        "options": {
+          "text": { "displayName": "纯文本" },
+          "html": { "displayName": "HTML" },
+          "both": { "displayName": "同时发送文本和 HTML" }
+        }
+      },
+      "text": { "displayName": "邮件正文（纯文本）" },
+      "html": { "displayName": "邮件正文（HTML）" },
+      "attachments": { "displayName": "附件" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

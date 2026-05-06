@@ -1,0 +1,23 @@
+{
+  "header": { "displayName": "合并" },
+  "nodeView": {
+    "displayName": "合并",
+    "description": "数据准备好后合并多个数据流",
+    "params": {
+      "mode": {
+        "displayName": "模式",
+        "options": {
+          "append": { "displayName": "追加" },
+          "mergeByFields": { "displayName": "按字段合并" },
+          "mergeByPosition": { "displayName": "按位置合并" },
+          "chooseBranch": { "displayName": "选择分支" },
+          "combineBySql": { "displayName": "SQL 合并" },
+          "multiplex": { "displayName": "多路复用" }
+        }
+      },
+      "combineBy": { "displayName": "合并方式" },
+      "numberInputs": { "displayName": "输入数量" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "header": { "displayName": "执行子工作流" },
+  "nodeView": {
+    "displayName": "执行子工作流",
+    "description": "执行另一个工作流",
+    "params": {
+      "source": {
+        "displayName": "来源",
+        "options": {
+          "database": { "displayName": "从数据库" },
+          "localFile": { "displayName": "从本地文件" },
+          "parameter": { "displayName": "从参数" },
+          "url": { "displayName": "从 URL" }
+        }
+      },
+      "workflowId": { "displayName": "工作流" },
+      "waitForSubWorkflow": { "displayName": "等待子工作流完成", "description": "是否等待子工作流完成后再继续" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

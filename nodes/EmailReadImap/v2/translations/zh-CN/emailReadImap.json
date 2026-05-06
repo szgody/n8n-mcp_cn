@@ -1,0 +1,20 @@
+{
+  "header": { "displayName": "读取邮件 (IMAP)" },
+  "nodeView": {
+    "displayName": "读取邮件 (IMAP)",
+    "description": "通过 IMAP 协议读取邮件",
+    "params": {
+      "mailbox": { "displayName": "邮箱文件夹", "description": "要读取的邮箱文件夹" },
+      "postProcessAction": {
+        "displayName": "读取后操作",
+        "options": {
+          "delete": { "displayName": "删除邮件" },
+          "read": { "displayName": "标记为已读" },
+          "nothing": { "displayName": "不做任何操作" }
+        }
+      },
+      "downloadAttachments": { "displayName": "下载附件" },
+      "options": { "displayName": "选项" }
+    }
+  }
+}

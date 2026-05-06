@@ -1,0 +1,13 @@
+{
+  "header": { "displayName": "工作流工具" },
+  "nodeView": {
+    "displayName": "工作流工具",
+    "description": "将另一个工作流作为工具使用",
+    "params": {
+      "name": { "displayName": "工具名称" },
+      "description": { "displayName": "工具描述" },
+      "source": { "displayName": "工作流来源" },
+      "workflowId": { "displayName": "工作流 ID" }
+    }
+  }
+}

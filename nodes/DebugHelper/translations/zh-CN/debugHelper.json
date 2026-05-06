@@ -1,0 +1,7 @@
+{
+  "header": { "displayName": "调试助手" },
+  "nodeView": {
+    "displayName": "调试助手",
+    "description": "用于测试 n8n 节点行为的调试工具"
+  }
+}

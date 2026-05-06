@@ -1,0 +1,31 @@
+version: "3.8"
+
+services:
+  n8n:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: n8n-zh:1.87.2
+    container_name: n8n-zh
+    restart: unless-stopped
+    ports:
+      - "5678:5678"
+    environment:
+      - N8N_DEFAULT_LOCALE=zh-CN
+      - N8N_SECURE_COOKIE=false
+      # Optional: set your own encryption key (recommended for production)
+      # - N8N_ENCRYPTION_KEY=your-32-char-secret-key-here
+      # Optional: set timezone
+      # - GENERIC_TIMEZONE=Asia/Shanghai
+      # - TZ=Asia/Shanghai
+    volumes:
+      - n8n_data:/home/node/.n8n
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:5678/healthz"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+volumes:
+  n8n_data:
+    driver: local

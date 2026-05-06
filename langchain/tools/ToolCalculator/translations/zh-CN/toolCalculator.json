@@ -1,0 +1,7 @@
+{
+  "header": { "displayName": "计算器工具" },
+  "nodeView": {
+    "displayName": "计算器工具",
+    "description": "允许 AI 智能体进行数学计算"
+  }
+}

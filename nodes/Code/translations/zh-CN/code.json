@@ -1,0 +1,25 @@
+{
+  "header": { "displayName": "代码" },
+  "nodeView": {
+    "displayName": "代码",
+    "description": "运行自定义 JavaScript 或 Python 代码",
+    "params": {
+      "mode": {
+        "displayName": "模式",
+        "options": {
+          "runOnceForAllItems": { "displayName": "处理所有项目" },
+          "runOnceForEachItem": { "displayName": "逐项处理" }
+        }
+      },
+      "language": {
+        "displayName": "语言",
+        "options": {
+          "javaScript": { "displayName": "JavaScript" },
+          "python": { "displayName": "Python" }
+        }
+      },
+      "jsCode": { "displayName": "JavaScript 代码" },
+      "pythonCode": { "displayName": "Python 代码" }
+    }
+  }
+}
